@@ -1,0 +1,19 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Models
+yolov8n.pt
+
+# Databases
+*.db
+recycling_history.db
+
+# OS
+.DS_Store
+Thumbs.db
